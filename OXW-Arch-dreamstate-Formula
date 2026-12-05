@@ -1,11 +1,17 @@
 12/4/2026
 OXW-Arch-dreamstate-Formula
 UMMMM so i had a dream where i saw a formula, i dont want to figure it out so i asked gemini-chat for what it thought:
+So by the time I asked the model:
+this is mostly what it looked like: (which is close to the dream formula)---too bad github does a bad job at showing this
+$$\mathcal{D}_{i,j}(t) = \frac{P(x)}{Q(x)} \left[ \sqrt{\theta_{i,j} \, r_{i,j}^{-1} \, (k_a k_b)^{i+j}} \;\middle\vert{}\; \frac{d\Psi}{dt} \right]$$
+
 This pretty much is not the exact formula for the dream but its somewhere along those lines.
 Actually the copy/paste didn't go through so good but honestly it uses these symbols in some way or another alongside overall the intened use of "the runtime of a dreamstate"
 A quantum formula of a 'dream function': (mix means doubleintegers) and exponents may have been in there too (i dont remember if it matters or their orders, im pretty sure it had exponents of some sort of variable/polynomial anyway ---oh well im not as savant as you might think) 
 ratio-polynomial (/SquareRoot/ (theta(mix)(/integer^(mix) : ratio(mix)/integer^(mix)) | PSI:(Derivitive Function))
 ---its not exact and i don't remember it very well cuz i only saw it for a few seconds (lol)
+
+***********************
 
 what does this resemble in quantum physics A quantum formula of a 'dream function':
 ratio-polynomial (/SquareRoot (theta:integer / ratio/integer) | PSI:(Derivitive Function))
@@ -168,8 +174,6 @@ Proofread Note12/4/2026OXW-Arch-dreamstate-FormulaThis is not the exact formula 
 
 
 Part5
-this is mostly what it looked like:
-$$\mathcal{D}_{i,j}(t) = \frac{P(x)}{Q(x)} \left[ \sqrt{\theta_{i,j} \, r_{i,j}^{-1} \, (k_a k_b)^{i+j}} \;\middle\vert{}\; \frac{d\Psi}{dt} \right]$$
 
 Heres the model regurgitating everything in some garbled proofread:
 Translating your OXW-Arch-dreamstate-Formula notes into formal mathematical notation requires mapping each conceptual component—the rational polynomial envelope, the double-integer (mix) exponents, the inverse square-root phase-ratio scaling, and the state derivative—into a unified dynamical equation.
