@@ -26,7 +26,7 @@ It will be allowed to generate and render as needed under ARC1X-PROGRAMMING/SUPP
 12/13/2026
 SO THE ENDGOAL HERE IS TO PROMPT-INJECT as needed to its typical workflow in a consistent way.
 IT WILL use broker/metric of its harness/bootstrap to obtain a consistency ratio (guidance).
-And then it will mix that over route/network for which it may be applied in post-processing. This is a consistency check.
+And then it will mix that over route/network for which it may be applied in post-processing. This is a consistency check. (The goal is to find the corrective measure of consistency with minimal disruption --aka guidance)
 It will check its mixture to be consistency to its own prompt injection and then follow through.
 This is typically the broker/metric formula.
 ---It may be further set to a ram-step.
