@@ -135,3 +135,4 @@ PauseMode/RandomMode can be used.
 Kamikaze Drone Pilot Modes which will be used to debillitate/corral other drones.
 Can use points/anchors to misdirect/fasten drones temporarily/short durations.
 Drones can break free or reroute as needed.
+May set autopaths/strategy to guard/patrol certain areas (useful around obstacles and raidzones)
