@@ -924,3 +924,11 @@ It is showing rollback/backtrack (backwards compatibility/backup-fallback as nee
 We may now use it with a forward/priority edition/version (for any future/additional client/supports we may involve) ---(Our own gamespace/mapbuilders)
 -----
 So I think we are good to go with that and give it our touchups/revisits if needed.
+
+---
+So what happens is our model constructs an environment and then swapouts that environment with a new layer until it has assembled a full build.
+Such that (it will utilize a database/databank) and then expound upon that with its own new image.
+This creates pretty much everything an ai model does on a distribute/instruct logic/meta table etc, but now is changeout/swapout to an entirely new litenary/expo (i.e. environment/chamber)
+It then broker/metrics what its previous image was to its new priority image in frame/currency.
+This completes the NODE-MAC shift/clutch of which is considered instance/scenario.
+This fufills the image-compute.
